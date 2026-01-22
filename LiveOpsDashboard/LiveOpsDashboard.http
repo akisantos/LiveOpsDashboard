@@ -1,0 +1,6 @@
+@LiveOpsDashboard_HostAddress = http://localhost:5076
+
+GET {{LiveOpsDashboard_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
